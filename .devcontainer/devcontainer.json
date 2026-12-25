@@ -1,0 +1,8 @@
+{
+    "name": "Ansible Tutorial review",
+    "dockerComposeFile": "../compose.yml",
+    "service": "controller",
+    "workspaceFolder": "/workspace",
+    "remoteUser": "vscode",
+    "shutdownAction": "none"
+}

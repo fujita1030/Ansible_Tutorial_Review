@@ -1,0 +1,11 @@
+---
+- name: First Ansible Playbook
+  hosts: debian
+  become: true
+
+  tasks:
+    - name: Create test file
+      ansible.builtin.copy:
+        content: "Hello from Ansible!\n"
+        dest: /etc/ansible-lab.txt
+        mode: "0644"

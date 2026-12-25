@@ -1,0 +1,36 @@
+name: ansible-tutorial-review
+
+services:
+  controller:
+    build:
+      context: .devcontainer
+    volumes:
+      - .:/workspace
+    command: sleep infinity
+    networks:
+      - labnet
+
+  debian1:
+    build:
+      context: target
+    hostname: debian1
+    networks:
+      - labnet
+
+  debian2:
+    build:
+      context: target
+    hostname: debian2
+    networks:
+      - labnet
+
+  debian3:
+    build:
+      context: target
+    hostname: debian3
+    networks:
+      - labnet
+
+networks:
+  labnet:
+    driver: bridge
